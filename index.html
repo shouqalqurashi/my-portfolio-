@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHFISH & MASARY | Portfolio</title>
+    <style>
+        :root {
+            --dark-bg: #030712;
+            --electric-blue: #3b82f6;
+            --cyber-pink: #c23dd7;
+            --glass: rgba(255, 255, 255, 0.05);
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        /* Animated Background Glows */
+        .glow {
+            position: fixed;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, var(--electric-blue), transparent 70%);
+            filter: blur(100px);
+            opacity: 0.2;
+            z-index: -1;
+            top: -100px;
+            right: -100px;
+        }
+
+        header {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 4rem;
+            margin: 0;
+            background: linear-gradient(90deg, #3b82f6, #d946ef);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 900;
+            letter-spacing: -2px;
+        }
+
+        .tagline {
+            font-size: 1.5rem;
+            font-weight: 300;
+            max-width: 700px;
+            color: #94a3b8;
+            margin: 20px 0;
+        }
+
+        .project-section {
+            padding: 50px 10%;
+        }
+
+        .card {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 24px;
+            margin-bottom: 30px;
+            transition: all 0.4s ease;
+        }
+
+        .card:hover {
+            border-color: var(--electric-blue);
+            box-shadow: 0 0 30px rgba(59, 130, 246, 0.2);
+            transform: scale(1.02);
+        }
+
+        .project-title {
+            font-size: 2.5rem;
+            margin: 0 0 10px 0;
+            color: var(--electric-blue);
+        }
+
+        .project-meta {
+            color: var(--cyber-pink);
+            font-weight: bold;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        .tech-list {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .tech-pill {
+            background: rgba(59, 130, 246, 0.1);
+            border: 1px solid var(--electric-blue);
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="glow"></div>
+    <header>
+        <h1>Computer Engineer</h1>
+        <p class="tagline"><b>Building the future through data-driven AI solutions and seamless IoT connectivity.</b></p>
+    </header>
+
+    <div class="project-section">
+        <div class="card">
+            <span class="project-meta">SDAIA T5 Bootcamp • AI & CV</span>
+            <h2 class="project-title">TECHFISH</h2>
+            <p>An advanced computer vision application for automated fish species identification and freshness grading. Built to optimize supply chain quality control using state-of-the-art deep learning.</p>
+            <div class="tech-list">
+                <span class="tech-pill">YOLOv8</span>
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">Roboflow</span>
+                <span class="tech-pill">Dataset Augmentation</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <span class="project-meta">Graduation Project • IoT</span>
+            <h2 class="project-title">MASARY</h2>
+            <p>A smart parking ecosystem bridging hardware and cloud. I specialized in the <b>NodeMCU programming</b> for real-time cloud synchronization, turning local hardware into a connected urban solution.</p>
+            <div class="tech-list">
+                <span class="tech-pill">NodeMCU</span>
+                <span class="tech-pill">C++</span>
+                <span class="tech-pill">Cloud Integration</span>
+                <span class="tech-pill">IoT Protocol</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
