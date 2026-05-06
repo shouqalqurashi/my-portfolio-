@@ -6,15 +6,16 @@
     <title>TECHFISH & MASARY | Portfolio</title>
     <style>
         :root {
-            --dark-bg: #030712;
-            --electric-blue: #3b82f6;
-            --cyber-pink: #c23dd7;
-            --glass: rgba(255, 255, 255, 0.05);
+            --bg-color: #f8fafc;
+            --electric-blue: #0284c7;
+            --cyber-pink: #db2777;
+            --glass: rgba(255, 255, 255, 0.7);
+            --text-color: #0f172a;
         }
 
         body {
-            background-color: var(--dark-bg);
-            color: #ffffff;
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0e7ff 50%, #fae8ff 100%);
+            color: var(--text-color);
             font-family: 'Inter', sans-serif;
             margin: 0;
             overflow-x: hidden;
@@ -25,9 +26,9 @@
             position: fixed;
             width: 400px;
             height: 400px;
-            background: radial-gradient(circle, var(--electric-blue), transparent 70%);
-            filter: blur(100px);
-            opacity: 0.2;
+            background: radial-gradient(circle, rgba(56, 189, 248, 0.6), transparent 70%);
+            filter: blur(80px);
+            opacity: 0.6;
             z-index: -1;
             top: -100px;
             right: -100px;
@@ -46,7 +47,7 @@
         h1 {
             font-size: 4rem;
             margin: 0;
-            background: linear-gradient(90deg, #3b82f6, #d946ef);
+            background: linear-gradient(90deg, var(--electric-blue), var(--cyber-pink));
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             font-weight: 900;
@@ -57,7 +58,7 @@
             font-size: 1.5rem;
             font-weight: 300;
             max-width: 700px;
-            color: #94a3b8;
+            color: #475569;
             margin: 20px 0;
         }
 
@@ -67,8 +68,9 @@
 
         .card {
             background: var(--glass);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
             padding: 40px;
             border-radius: 24px;
             margin-bottom: 30px;
@@ -76,8 +78,8 @@
         }
 
         .card:hover {
-            border-color: var(--electric-blue);
-            box-shadow: 0 0 30px rgba(59, 130, 246, 0.2);
+            border-color: rgba(2, 132, 199, 0.4);
+            box-shadow: 0 15px 35px rgba(2, 132, 199, 0.15);
             transform: scale(1.02);
         }
 
@@ -101,8 +103,10 @@
         }
 
         .tech-pill {
-            background: rgba(59, 130, 246, 0.1);
+            background: rgba(2, 132, 199, 0.1);
             border: 1px solid var(--electric-blue);
+            color: var(--electric-blue);
+            font-weight: 600;
             padding: 5px 15px;
             border-radius: 50px;
             font-size: 0.8rem;
